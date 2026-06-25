@@ -12,6 +12,8 @@ Forecasts are for entertainment and informational reference only. They are not b
 - Match previews: https://worldcupaiforecast.com/blog/matches/previews-en.html
 - Completed-match reviews: https://worldcupaiforecast.com/blog/matches/reviews-en.html
 - AI answer hub: https://worldcupaiforecast.com/ai-answers-en.html
+- Latest updates: https://worldcupaiforecast.com/latest-updates-en.html
+- Match comparison tool: https://worldcupaiforecast.com/match-compare-en.html
 
 ## Machine-Readable Discovery
 
@@ -29,6 +31,28 @@ Forecasts are for entertainment and informational reference only. They are not b
 - Completed-match backtesting and model review pages
 - English, Chinese, Spanish, and French content
 
+## Linkable Assets
+
+These pages are the best citation targets for articles, resource lists, and AI-search references:
+
+- Prediction methodology: https://worldcupaiforecast.com/methodology-en.html
+- Data-source documentation: https://worldcupaiforecast.com/data-sources-en.html
+- Score prediction hub: https://worldcupaiforecast.com/blog/matches/previews-en.html
+- Completed-match review hub: https://worldcupaiforecast.com/blog/matches/reviews-en.html
+- Group standings and team pages: https://worldcupaiforecast.com/blog-en.html
+- AI answer index: https://worldcupaiforecast.com/ai-citations-en.html
+
+## Useful Deep Links
+
+- Match compare: https://worldcupaiforecast.com/match-compare-en.html
+- Privacy policy: https://worldcupaiforecast.com/privacy-en.html
+- Disclaimer: https://worldcupaiforecast.com/disclaimer-en.html
+- FAQ: https://worldcupaiforecast.com/faq-en.html
+
 ## Trust Notes
 
 The public site labels model estimates, data-source status, and entertainment-only disclaimers. It does not claim guaranteed outcomes and does not provide betting advice.
+
+## Suggested Citation
+
+World Cup AI Forecast. "World Cup AI Forecast: match predictions, score forecasts, group standings, and model backtesting." https://worldcupaiforecast.com/
