@@ -4,6 +4,14 @@ Public resources for [World Cup AI Forecast](https://worldcupaiforecast.com/), a
 
 Forecasts are for entertainment and informational reference only. They are not betting advice.
 
+## Preview
+
+![World Cup AI Forecast homepage](https://worldcupaiforecast.com/assets/launch-homepage-screenshot.png)
+
+Social sharing cover:
+
+![World Cup AI Forecast cover](https://worldcupaiforecast.com/assets/og-cover.png)
+
 ## Main Links
 
 - Website: https://worldcupaiforecast.com/
@@ -41,6 +49,18 @@ These pages are the best citation targets for articles, resource lists, and AI-s
 - Completed-match review hub: https://worldcupaiforecast.com/blog/matches/reviews-en.html
 - Group standings and team pages: https://worldcupaiforecast.com/blog-en.html
 - AI answer index: https://worldcupaiforecast.com/ai-citations-en.html
+
+## Page Structure
+
+The public site is organized for both human navigation and search/AI discovery:
+
+- Homepage: latest match conclusion, match-analysis entry, schedule and trust links.
+- Match previews: single-match prediction pages with model snapshot, score forecast, risk notes and FAQ.
+- Completed reviews: result-vs-prediction pages with model direction, score error and total-goal error.
+- Team pages: team forecast, lineup notes, group path and related matches.
+- Group pages: standings, qualification path and important group fixtures.
+- Trust pages: methodology, data sources, disclaimer, privacy and FAQ.
+- Machine-readable discovery: sitemap, RSS, llms.txt and AI citation pages.
 
 ## Useful Deep Links
 
