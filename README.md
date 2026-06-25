@@ -1,0 +1,34 @@
+# World Cup AI Forecast Resources
+
+Public resources for [World Cup AI Forecast](https://worldcupaiforecast.com/), a multilingual football analytics site for World Cup match previews, score forecasts, group standings, lineup notes, and completed-match model backtesting.
+
+Forecasts are for entertainment and informational reference only. They are not betting advice.
+
+## Main Links
+
+- Website: https://worldcupaiforecast.com/
+- Methodology: https://worldcupaiforecast.com/methodology-en.html
+- Data sources: https://worldcupaiforecast.com/data-sources-en.html
+- Match previews: https://worldcupaiforecast.com/blog/matches/previews-en.html
+- Completed-match reviews: https://worldcupaiforecast.com/blog/matches/reviews-en.html
+- AI answer hub: https://worldcupaiforecast.com/ai-answers-en.html
+
+## Machine-Readable Discovery
+
+- Sitemap index: https://worldcupaiforecast.com/sitemap.xml
+- RSS feed: https://worldcupaiforecast.com/feed.xml
+- LLM summary: https://worldcupaiforecast.com/llms.txt
+- Full LLM summary: https://worldcupaiforecast.com/llms-full.txt
+
+## What The Site Covers
+
+- World Cup match win/draw/loss probabilities
+- AI score forecasts and fair-odds estimates
+- Group standings and qualification-path analysis
+- Lineup and player-status notes
+- Completed-match backtesting and model review pages
+- English, Chinese, Spanish, and French content
+
+## Trust Notes
+
+The public site labels model estimates, data-source status, and entertainment-only disclaimers. It does not claim guaranteed outcomes and does not provide betting advice.
